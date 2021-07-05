@@ -80,9 +80,9 @@ changeArray(slice1) // slice1의 structure(pointer,len,cap)24byte 가 복사됨,
 //추후에 slice1을 print하면 3번째 원소는 200이 됨
 ```
 
-append()동작 원리
-빈 공간이 있으면 기존 slice의 배열공간을 공유함, 빈 공간이 없으면 배열을 새로 할당하고 copy함
-(남은 빈 공간 = cap - len)
+append()동작 원리  
+빈 공간이 있으면 기존 slice의 배열공간을 공유함, 빈 공간이 없으면 배열을 새로 할당하고 copy함  
+(남은 빈 공간 = cap - len)  
 
 
 
